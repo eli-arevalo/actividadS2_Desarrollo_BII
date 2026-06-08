@@ -10,8 +10,6 @@ import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.security.Keys;
 
-
-import javax.crypto.SecretKey;
 import java.util.Date;
 import java.util.function.Function;
 
@@ -87,15 +85,4 @@ public class JwtUtil {
 
         return username.equals(userDetails.getUsername()) && !isTokenExpired(token);
     }
-
-    
-    
-
-
-
-
-
-
-
-
 }

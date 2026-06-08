@@ -3,6 +3,8 @@ package com.minimarket.entity;
 import jakarta.persistence.*;
 import java.util.List;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 @Entity
 public class Categoria {
     @Id
@@ -12,6 +14,7 @@ public class Categoria {
     @Column(nullable = false, unique = true)
     private String nombre;
 
+    @JsonIgnore
     @OneToMany(mappedBy = "categoria", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Producto> productos;
 
